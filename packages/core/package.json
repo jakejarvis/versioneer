@@ -22,7 +22,7 @@
     "cheerio": "^1.2.0",
     "dom-serializer": "^3.1.1",
     "domhandler": "^6.0.1",
-    "domutils": "^4.0.2",
+    "domutils": "^4.1.2",
     "drizzle-orm": "catalog:",
     "htmlparser2": "^12.0.0",
     "jsonpath-plus": "^10.4.0",
